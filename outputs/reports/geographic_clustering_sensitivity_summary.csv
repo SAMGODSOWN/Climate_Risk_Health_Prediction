@@ -1,0 +1,6 @@
+Distance_Threshold_km,Geographic_Clusters,Merged_Coordinate_Clusters,Records_In_Merged_Clusters,Largest_Cluster_Records,Smallest_Cluster_Records,Clusters_With_Both_Target_Classes
+0.25,39,3,814,484,2,39
+0.5,35,5,1198,484,2,35
+1.0,26,7,1813,995,2,26
+2.0,19,8,2413,1115,2,19
+5.0,9,2,2648,2548,2,9

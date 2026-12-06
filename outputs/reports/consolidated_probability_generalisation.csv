@@ -1,0 +1,4 @@
+Probability_Method,Evaluation_Period,PR_AUC,ROC_AUC,Brier_Score,Log_Loss
+Earlier-period OOF HGB,Earlier-period OOF,0.9047,0.839,0.1474,0.4512
+Raw HGB,Later chronological period,0.63,0.5934,0.2535,0.6996
+Sigmoid-calibrated HGB,Later chronological period,0.63,0.5934,0.2493,0.6907

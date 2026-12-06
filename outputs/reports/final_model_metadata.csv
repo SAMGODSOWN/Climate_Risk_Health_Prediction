@@ -1,0 +1,2 @@
+model,feature_variant,number_of_features,training_records,test_records,max_iter,learning_rate,max_leaf_nodes,min_samples_leaf,l2_regularization,random_state,reference_threshold,threshold_status
+HistGradientBoostingClassifier,all_available_groups,14,3146,1030,150,0.05,15,20,1.0,42,0.5,Reference only; not operationally optimised

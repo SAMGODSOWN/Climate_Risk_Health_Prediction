@@ -1,0 +1,15 @@
+# Automatic text file detection and line-ending normalization
+* text=auto
+
+# Notebook, HTML and tabular data
+*.ipynb text
+*.html text
+*.csv text
+*.txt text
+*.md text
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.joblib binary

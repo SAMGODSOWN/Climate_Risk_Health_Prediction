@@ -1,0 +1,6 @@
+distance_threshold_km,n_records,n_geographic_groups,largest_group_records,largest_group_share,smallest_group_records,groups_with_at_least_5_records,groups_with_at_least_10_records
+0.25,3146,39,484,0.15384615384615385,2,37,36
+0.5,3146,35,484,0.15384615384615385,2,33,32
+1.0,3146,26,995,0.31627463445645265,2,24,24
+2.0,3146,19,1115,0.35441830896376353,2,17,17
+5.0,3146,9,2548,0.8099173553719008,2,7,7

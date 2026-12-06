@@ -1,0 +1,3 @@
+method,Brier_score,Log_loss
+Earlier-period prevalence baseline,0.2663358728529869,0.7287862958065788
+HistGradientBoosting raw probabilities,0.25345576917308393,0.6995725779315002
